@@ -1,0 +1,14 @@
+# Build output
+**/bin/
+**/obj/
+
+# Visual Studio and editor state
+.vs/
+*.user
+*.suo
+
+# Local environment files
+*.local.json
+
+# Temporary files
+*.tmp

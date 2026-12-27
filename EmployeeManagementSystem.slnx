@@ -1,0 +1,6 @@
+
+<Solution>
+  <Project Path="src/EmployeeManagementSystem/EmployeeManagementSystem.csproj" />
+  <Project Path="src/EmployeeManagementSystem.Business/EmployeeManagementSystem.Business.csproj" />
+  <Project Path="src/EmployeeManagementSystem.Data/EmployeeManagementSystem.Data.csproj" />
+</Solution>
