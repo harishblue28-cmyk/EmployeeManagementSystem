@@ -28,4 +28,6 @@ Apply migrations to the configured SQL Server database with:
 dotnet ef database update --project src/EmployeeManagementSystem.Data --startup-project src/EmployeeManagementSystem
 ```
 
+After applying migrations, run [`database/seed.sql`](database/seed.sql) in SQL Server Management Studio to insert 10 sample departments and 100 sample employees. The script skips departments already present by name and employees already present by email, so it can be run again without duplicating its sample rows.
+
 Configure the `DefaultConnection` connection string in the API project's appsettings or through user secrets/environment configuration.
